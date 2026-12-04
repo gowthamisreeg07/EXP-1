@@ -1,8 +1,8 @@
 ## EXPERIMENT NO. 1 – VERIFICATION OF KIRCHHOFF'S LAWS
 
-| **Name:** |  | **Reg. No.:** |  |
+| **Name:Gowthami Sree.G** |  | **Reg. No.:26004355** |  |
 |---|---|---|---|
-| **Date:** | | **Batch / Section:** | |
+| **Date:4-12-2026** | | **Batch / Section:26ODJ102** | |
 
 ---
 
